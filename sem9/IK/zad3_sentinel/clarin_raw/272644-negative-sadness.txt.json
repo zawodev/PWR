@@ -1,0 +1,9 @@
+{
+ "filename": "272644-negative-sadness.txt",
+ "times": [
+  0.3298365759999342,
+  0.3985501330000716,
+  0.3180854830000044
+ ],
+ "raw": "{\"data\": [{\"text\": \"Niestety dysk SSD, który kupiłem u was miesiąc temu, przestał działać i straciłem całą pracę inżynierską i zdjęcia z kilku lat. Gwarancja pewnie pokryje sam dysk, ale danych już nikt mi nie odda...\", \"emotions\": {\"joy\": 0.0013836548896506429, \"trust\": 0.016093086451292038, \"anticipation\": 0.996855616569519, \"surprise\": 0.0012761615216732025, \"fear\": 0.004933928605169058, \"sadness\": 0.9999581575393677, \"disgust\": 0.002713302383199334, \"anger\": 0.23129890859127045, \"positive\": 0.0018502173479646444, \"negative\": 0.9993501305580139, \"neutral\": 9.309007873525843e-05}}]}"
+}

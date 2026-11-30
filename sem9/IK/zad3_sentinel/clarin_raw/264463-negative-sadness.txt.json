@@ -1,0 +1,9 @@
+{
+ "filename": "264463-negative-sadness.txt",
+ "times": [
+  0.3394738019999295,
+  0.3658724730000813,
+  0.4873450679999678
+ ],
+ "raw": "{\"data\": [{\"text\": \"Dzięki, że tak długo szukałeś, ale skoro oryginalnej tylnej szyby do Celiki już nigdzie nie ma, to chyba czas się z nią pożegnać… Jeździł nią jeszcze mój tata.\", \"emotions\": {\"joy\": 0.0008422609535045922, \"trust\": 0.001813435461372137, \"anticipation\": 0.9995570778846741, \"surprise\": 0.0002661724283825606, \"fear\": 0.0008068287279456854, \"sadness\": 0.9993541836738586, \"disgust\": 0.000734568340703845, \"anger\": 0.038308799266815186, \"positive\": 0.012430726550519466, \"negative\": 0.9980960488319397, \"neutral\": 0.0009014956303872168}}]}"
+}

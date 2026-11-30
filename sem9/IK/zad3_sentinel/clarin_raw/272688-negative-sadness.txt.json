@@ -1,0 +1,9 @@
+{
+ "filename": "272688-negative-sadness.txt",
+ "times": [
+  0.34481905699999515,
+  0.6267974360000608,
+  0.3164118269999108
+ ],
+ "raw": "{\"data\": [{\"text\": \"Konsultant na czacie był naprawdę miły i pomocny, ale i tak jest mi przykro, bo komputer na urodziny syna nie dojdzie na czas.\", \"emotions\": {\"joy\": 0.9963900446891785, \"trust\": 0.9325445890426636, \"anticipation\": 0.6967954039573669, \"surprise\": 0.0024249765556305647, \"fear\": 0.0009549677488394082, \"sadness\": 0.9999362230300903, \"disgust\": 0.0011218880536034703, \"anger\": 0.0019778446294367313, \"positive\": 0.9988019466400146, \"negative\": 0.9989745616912842, \"neutral\": 0.00012286762648727745}}]}"
+}

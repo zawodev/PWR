@@ -1,0 +1,9 @@
+{
+ "filename": "272688-negative-anger.txt",
+ "times": [
+  0.31395857999996224,
+  0.3883732249998957,
+  0.2833534349999809
+ ],
+ "raw": "{\"data\": [{\"text\": \"Ile razy mam jeszcze pisać w sprawie tego zasilacza?! Trzeci raz wysyłam zdjęcia, a wy dalej nic nie wiecie.\", \"emotions\": {\"joy\": 0.00018665702373255044, \"trust\": 0.0007082856609486043, \"anticipation\": 0.0005394323379732668, \"surprise\": 0.006888695061206818, \"fear\": 0.000350731861544773, \"sadness\": 0.9963287711143494, \"disgust\": 0.7536967396736145, \"anger\": 0.9999881982803345, \"positive\": 0.0003052807878702879, \"negative\": 0.9998393058776855, \"neutral\": 0.0005088506150059402}}]}"
+}

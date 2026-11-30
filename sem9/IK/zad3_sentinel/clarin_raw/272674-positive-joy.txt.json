@@ -1,0 +1,9 @@
+{
+ "filename": "272674-positive-joy.txt",
+ "times": [
+  0.31670658999996704,
+  0.2998610680001548,
+  0.33601875199997266
+ ],
+ "raw": "{\"data\": [{\"text\": \"Mega wyszła ta szarlotka, w życiu bym nie powiedział, że uda mi się ją ogarnąć za pierwszym razem! 😋🍰\", \"emotions\": {\"joy\": 0.9993461966514587, \"trust\": 0.0037487726658582687, \"anticipation\": 0.019162872806191444, \"surprise\": 0.999804675579071, \"fear\": 0.0027504705358296633, \"sadness\": 0.14919498562812805, \"disgust\": 0.05708848685026169, \"anger\": 0.004906329791992903, \"positive\": 0.9996237754821777, \"negative\": 0.615760862827301, \"neutral\": 4.126406929572113e-05}}]}"
+}

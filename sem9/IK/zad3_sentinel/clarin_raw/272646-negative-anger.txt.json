@@ -1,0 +1,9 @@
+{
+ "filename": "272646-negative-anger.txt",
+ "times": [
+  0.36828967299993565,
+  0.3959966390000318,
+  0.2982500660000369
+ ],
+ "raw": "{\"data\": [{\"text\": \"Nie przechodzi mi BLIK przy finalizacji koszyka, co chwila wywala błąd i znowu muszę klikać od zera, szlag mnie trafia\", \"emotions\": {\"joy\": 0.0007069753482937813, \"trust\": 0.0008672448457218707, \"anticipation\": 0.00035790924448519945, \"surprise\": 0.0006996298325248063, \"fear\": 0.0011245007626712322, \"sadness\": 0.9995867609977722, \"disgust\": 0.9998403787612915, \"anger\": 0.9999288320541382, \"positive\": 0.00034106618841178715, \"negative\": 0.9999430179595947, \"neutral\": 0.00013560467050410807}}]}"
+}

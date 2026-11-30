@@ -1,0 +1,9 @@
+{
+ "filename": "272674-positive-sadness.txt",
+ "times": [
+  0.3685458490001565,
+  0.31987179499992635,
+  0.37440411099987614
+ ],
+ "raw": "{\"data\": [{\"text\": \"Zrobiłem dzisiaj ten barszcz według przepisu z aplikacji i wyszedł dokładnie taki, jaki kiedyś gotowała moja babcia. Aż się wzruszyłem przy stole, bo smakuje cudownie, chociaż trochę smutno się robi, że już nie mogę jej powiedzieć, jak świetnie ten przepis się sprawdził.\", \"emotions\": {\"joy\": 0.9998610019683838, \"trust\": 0.8735067248344421, \"anticipation\": 0.010970120318233967, \"surprise\": 0.004504476208239794, \"fear\": 0.0005485702422447503, \"sadness\": 0.9998798370361328, \"disgust\": 0.0006146016530692577, \"anger\": 0.0002878128725569695, \"positive\": 0.9989029169082642, \"negative\": 0.970990777015686, \"neutral\": 0.002254028571769595}}]}"
+}

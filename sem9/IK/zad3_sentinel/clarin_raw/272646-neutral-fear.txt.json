@@ -1,0 +1,9 @@
+{
+ "filename": "272646-neutral-fear.txt",
+ "times": [
+  0.3326481680001052,
+  0.38849732700009554,
+  0.33415077699987705
+ ],
+ "raw": "{\"data\": [{\"text\": \"Fajnie, że poleciłeś mi ten zbiór esejów, bo klimat jest naprawdę super, ale nie jestem pewien, czy nie jest za trudny na wieczorny relaks, a cena też nie należy do najniższych\", \"emotions\": {\"joy\": 0.9998242259025574, \"trust\": 0.0183874499052763, \"anticipation\": 0.11425470560789108, \"surprise\": 0.0003205356188118458, \"fear\": 0.005227053537964821, \"sadness\": 0.9998977184295654, \"disgust\": 0.00036733769229613245, \"anger\": 0.00038210226921364665, \"positive\": 0.9987653493881226, \"negative\": 0.9887085556983948, \"neutral\": 0.003162110922858119}}]}"
+}

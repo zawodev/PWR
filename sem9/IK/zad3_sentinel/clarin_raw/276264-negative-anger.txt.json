@@ -1,0 +1,9 @@
+{
+ "filename": "276264-negative-anger.txt",
+ "times": [
+  0.3246335819999331,
+  0.3595571389998895,
+  0.3162437969999701
+ ],
+ "raw": "{\"data\": [{\"text\": \"No świetnie, kolejny raz ktoś zmienił ustalenia w ostatniej chwili i teraz wszyscy mają udawać, że to było oczywiste. Serio, ile można?\", \"emotions\": {\"joy\": 0.00014828969142399728, \"trust\": 0.0011488490272313356, \"anticipation\": 0.0008443964761681855, \"surprise\": 0.024456163868308067, \"fear\": 0.0003341944538988173, \"sadness\": 0.93439781665802, \"disgust\": 0.7265463471412659, \"anger\": 0.9999881982803345, \"positive\": 0.0001497364282840863, \"negative\": 0.9986380934715271, \"neutral\": 0.0011598753044381738}}]}"
+}

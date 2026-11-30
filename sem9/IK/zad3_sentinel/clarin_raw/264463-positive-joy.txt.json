@@ -1,0 +1,9 @@
+{
+ "filename": "264463-positive-joy.txt",
+ "times": [
+  1.123102961000086,
+  0.3468107220001002,
+  0.29506830400009676
+ ],
+ "raw": "{\"data\": [{\"text\": \"Myślałem, że nikt już nie ma części do tak starego Avensisa, a tu proszę – oryginalne wahacze na stanie i odbiór jeszcze dziś! Ratujecie mi weekend 😁\", \"emotions\": {\"joy\": 0.9999145269393921, \"trust\": 0.9993364214897156, \"anticipation\": 0.0044231838546693325, \"surprise\": 0.9999667406082153, \"fear\": 0.0070640090852975845, \"sadness\": 0.10946407914161682, \"disgust\": 0.004687062464654446, \"anger\": 0.36218076944351196, \"positive\": 0.9993509650230408, \"negative\": 0.03438955917954445, \"neutral\": 0.0005641864845529199}}]}"
+}

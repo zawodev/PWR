@@ -1,0 +1,9 @@
+{
+ "filename": "264463-negative-irony.txt",
+ "times": [
+  0.33482780999997885,
+  0.3178418679999595,
+  0.3329384769999706
+ ],
+ "raw": "{\"data\": [{\"text\": \"Brawo, trzeci raz zamawiam prawe lusterko do C-HR i trzeci raz dostaję lewe. Może za czwartym razem chociaż kolor się zgodzi\", \"emotions\": {\"joy\": 0.0002811786544043571, \"trust\": 0.007120929658412933, \"anticipation\": 0.9999507665634155, \"surprise\": 0.03916283696889877, \"fear\": 0.0016255397349596024, \"sadness\": 0.9997479319572449, \"disgust\": 0.14522404968738556, \"anger\": 0.9951317310333252, \"positive\": 0.003511321498081088, \"negative\": 0.9994818568229675, \"neutral\": 0.001492829411290586}}]}"
+}

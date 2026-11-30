@@ -1,0 +1,9 @@
+{
+ "filename": "272688-neutral-none.txt",
+ "times": [
+  0.3434851450001588,
+  0.28974281099999644,
+  0.29640224299987494
+ ],
+ "raw": "{\"data\": [{\"text\": \"Hmm, ciekawy ten nowy konfigurator zestawów… zobaczymy, jak się sprawdzi w praktyce.\", \"emotions\": {\"joy\": 0.004349886439740658, \"trust\": 0.0007828197558410466, \"anticipation\": 0.9997578263282776, \"surprise\": 0.005602478981018066, \"fear\": 0.00033592895488254726, \"sadness\": 0.005598190240561962, \"disgust\": 0.001253129681572318, \"anger\": 0.0004368166846688837, \"positive\": 0.9981884360313416, \"negative\": 0.8568480014801025, \"neutral\": 0.9895110726356506}}]}"
+}

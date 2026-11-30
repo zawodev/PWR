@@ -1,0 +1,9 @@
+{
+ "filename": "272644-negative-fear.txt",
+ "times": [
+  0.34317861199997424,
+  0.32864149500005624,
+  0.4274397169999702
+ ],
+ "raw": "{\"data\": [{\"text\": \"Chyba źle podłączyłem przewody zasilające do karty graficznej, bo po włączeniu poczułem dziwny zapach spalenizny. Boję się, że coś uszkodziłem. Czy mogę jeszcze bezpiecznie włączyć komputer?\", \"emotions\": {\"joy\": 0.0010347821516916156, \"trust\": 0.003432728350162506, \"anticipation\": 0.950785756111145, \"surprise\": 0.030198538675904274, \"fear\": 0.9996751546859741, \"sadness\": 0.999599039554596, \"disgust\": 0.006855410058051348, \"anger\": 0.0036832864861935377, \"positive\": 0.00215602433308959, \"negative\": 0.9996968507766724, \"neutral\": 0.0003968808159697801}}]}"
+}

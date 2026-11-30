@@ -1,0 +1,9 @@
+{
+ "filename": "266539-negative-none.txt",
+ "times": [
+  0.3560710819999713,
+  0.3470385929999793,
+  0.3476866250000512
+ ],
+ "raw": "{\"data\": [{\"text\": \"Pociąg był wygodny i czysty, ale klimatyzacja nie działała przez całą drogę, więc było strasznie duszno.\", \"emotions\": {\"joy\": 0.9998515844345093, \"trust\": 0.0006102028419263661, \"anticipation\": 0.0007476306636817753, \"surprise\": 0.00028881808975711465, \"fear\": 0.0012844481971114874, \"sadness\": 0.9992868304252625, \"disgust\": 0.2005513608455658, \"anger\": 0.0002904800057876855, \"positive\": 0.9996155500411987, \"negative\": 0.9982189536094666, \"neutral\": 0.00014573354565072805}}]}"
+}

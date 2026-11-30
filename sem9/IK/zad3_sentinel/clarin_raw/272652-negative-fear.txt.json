@@ -1,0 +1,9 @@
+{
+ "filename": "272652-negative-fear.txt",
+ "times": [
+  0.36959124499981044,
+  0.5071516350001275,
+  0.29164548900007503
+ ],
+ "raw": "{\"data\": [{\"text\": \"Fajnie, że udało mi się złożyć zamówienie, ale trochę się boję, że podałem zły adres i paczka do mnie nie dotrze.\", \"emotions\": {\"joy\": 0.9978805780410767, \"trust\": 0.027653807774186134, \"anticipation\": 0.9976499676704407, \"surprise\": 0.009972335770726204, \"fear\": 0.12652410566806793, \"sadness\": 0.9957285523414612, \"disgust\": 0.00020860663789790124, \"anger\": 0.0003322040138300508, \"positive\": 0.9997219443321228, \"negative\": 0.9933320879936218, \"neutral\": 6.127028609625995e-05}}]}"
+}

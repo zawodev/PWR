@@ -1,0 +1,9 @@
+{
+ "filename": "264463-neutral-none.txt",
+ "times": [
+  0.33067285800007085,
+  0.3367537550000179,
+  0.32988152300004003
+ ],
+ "raw": "{\"data\": [{\"text\": \"Szukam filtra kabinowego i filtra powietrza do Lexusa RX 450h z 2019 r., numer VIN mogę podać. Poproszę listę zamienników z cenami netto i informację, które są dostępne od ręki w magazynie we Wrocławiu.\", \"emotions\": {\"joy\": 1.705455179035198e-05, \"trust\": 6.106146611273289e-05, \"anticipation\": 0.001488976296968758, \"surprise\": 0.0001582391996635124, \"fear\": 5.4073960200184956e-05, \"sadness\": 0.002296151127666235, \"disgust\": 0.00013560727529693395, \"anger\": 0.0004834700666833669, \"positive\": 0.01432709489017725, \"negative\": 0.16347885131835938, \"neutral\": 0.9996316432952881}}]}"
+}

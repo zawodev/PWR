@@ -1,0 +1,9 @@
+{
+ "filename": "276264-positive-joy.txt",
+ "times": [
+  0.3585935319999862,
+  0.3363892019999639,
+  0.32451942400007283
+ ],
+ "raw": "{\"data\": [{\"text\": \"Udało się! Po tygodniu poprawek wreszcie wszystko działa, a zespół jeszcze przyniósł ciasto na świętowanie 😄\", \"emotions\": {\"joy\": 0.9999979734420776, \"trust\": 0.08022232353687286, \"anticipation\": 0.0019111798610538244, \"surprise\": 0.0187093373388052, \"fear\": 0.0011743041686713696, \"sadness\": 0.9339815974235535, \"disgust\": 0.002422456396743655, \"anger\": 0.05347580090165138, \"positive\": 0.9999885559082031, \"negative\": 0.7531046867370605, \"neutral\": 0.0002983387967105955}}]}"
+}

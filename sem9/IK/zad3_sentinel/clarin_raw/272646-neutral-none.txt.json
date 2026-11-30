@@ -1,0 +1,9 @@
+{
+ "filename": "272646-neutral-none.txt",
+ "times": [
+  0.3010707690000345,
+  0.4303208369999538,
+  0.3296323630002007
+ ],
+ "raw": "{\"data\": [{\"text\": \"Szukam kryminału skandynawskiego po polsku, najlepiej z dostępem w miękkiej oprawie.\", \"emotions\": {\"joy\": 0.014279371127486229, \"trust\": 0.0007360896561294794, \"anticipation\": 0.9999548196792603, \"surprise\": 0.0007079191855154932, \"fear\": 0.00022118850029073656, \"sadness\": 0.10225063562393188, \"disgust\": 0.0018615421140566468, \"anger\": 0.0005707572563551366, \"positive\": 0.9930379986763, \"negative\": 0.585561990737915, \"neutral\": 0.9951704144477844}}]}"
+}

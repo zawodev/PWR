@@ -1,0 +1,9 @@
+{
+ "filename": "276264-negative-irony.txt",
+ "times": [
+  0.3225083419999919,
+  0.3852658400001019,
+  0.4303780170000664
+ ],
+ "raw": "{\"data\": [{\"text\": \"Fantastycznie, pociąg odwołany pięć minut przed odjazdem, a aplikacja oczywiście poinformowała mnie o tym z wyprzedzeniem. Cudowna organizacja 🙃\", \"emotions\": {\"joy\": 0.9999241828918457, \"trust\": 0.9999502897262573, \"anticipation\": 8.354796591447666e-05, \"surprise\": 0.0054090749472379684, \"fear\": 0.0005561867146752775, \"sadness\": 0.0024853425566107035, \"disgust\": 0.0007020813645794988, \"anger\": 0.002175085013732314, \"positive\": 0.9995930790901184, \"negative\": 0.0018079678993672132, \"neutral\": 0.00034022703766822815}}]}"
+}

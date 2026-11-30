@@ -1,0 +1,9 @@
+{
+ "filename": "272688-positive-joy.txt",
+ "times": [
+  0.39918108400001984,
+  0.319322037999882,
+  0.3483446879999974
+ ],
+ "raw": "{\"data\": [{\"text\": \"Serio?! Nie spodziewałem się, że zwrot pieniędzy za monitor pójdzie tak szybko 😮 sztos\", \"emotions\": {\"joy\": 0.9998481273651123, \"trust\": 0.9413893222808838, \"anticipation\": 0.01759328506886959, \"surprise\": 0.9996322393417358, \"fear\": 0.004552717320621014, \"sadness\": 0.7850290536880493, \"disgust\": 0.054355502128601074, \"anger\": 0.9986808896064758, \"positive\": 0.9991299510002136, \"negative\": 0.8246743679046631, \"neutral\": 2.184083132306114e-05}}]}"
+}

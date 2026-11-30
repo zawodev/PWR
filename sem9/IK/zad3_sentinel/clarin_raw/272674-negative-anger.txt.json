@@ -1,0 +1,9 @@
+{
+ "filename": "272674-negative-anger.txt",
+ "times": [
+  0.3445477469999787,
+  0.288550548999865,
+  0.2809921289999693
+ ],
+ "raw": "{\"data\": [{\"text\": \"No nie, ten przepis na pizzę to jest jakaś kompletna porażka! Robiłem wszystko dokładnie tak, jak aplikacja pokazywała krok po kroku, nie zmieniłem ani jednego składnika, a ciasto w ogóle nie wyrosło i wyszedł z tego twardy zakalec. Straciłem ponad dwie godziny w kuchni i jeszcze muszę teraz zamawiać jedzenie, bo nikt tego nie tknie 😡\", \"emotions\": {\"joy\": 0.000200980604859069, \"trust\": 0.0007858294993638992, \"anticipation\": 0.0004921650397591293, \"surprise\": 0.0007583386031910777, \"fear\": 0.000852971279527992, \"sadness\": 0.9998375177383423, \"disgust\": 0.9979457259178162, \"anger\": 0.9998704195022583, \"positive\": 5.4825501138111576e-05, \"negative\": 0.9999524354934692, \"neutral\": 0.00010316456609871238}}]}"
+}

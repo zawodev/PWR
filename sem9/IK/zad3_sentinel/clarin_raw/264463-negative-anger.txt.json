@@ -1,0 +1,9 @@
+{
+ "filename": "264463-negative-anger.txt",
+ "times": [
+  0.3457316469998659,
+  0.30973218899998756,
+  0.3438824120000845
+ ],
+ "raw": "{\"data\": [{\"text\": \"Ile jeszcze mam czekać?! Amortyzatory KYB miały być wczoraj, a status od tygodnia stoi na „w realizacji”. Auto klienta blokuje mi stanowisko w warsztacie, klient dzwoni co godzinę, a od was nikt nawet nie odbiera telefonu. Jeszcze jeden taki numer i zamawiam gdzie indziej.\", \"emotions\": {\"joy\": 0.00015219184570014477, \"trust\": 0.0011068364838138223, \"anticipation\": 0.0005607318598777056, \"surprise\": 0.0008998381672427058, \"fear\": 0.0005552374641411006, \"sadness\": 0.9995017051696777, \"disgust\": 0.5482684969902039, \"anger\": 0.9999679327011108, \"positive\": 0.00012199390766909346, \"negative\": 0.9998894929885864, \"neutral\": 0.000268141069682315}}]}"
+}

@@ -1,0 +1,9 @@
+{
+ "filename": "272688-positive-none.txt",
+ "times": [
+  0.3381540540001424,
+  0.39812447500003145,
+  0.34251599800018084
+ ],
+ "raw": "{\"data\": [{\"text\": \"Nie mogę powiedzieć, żebym był niezadowolony – montaż zestawu zrobiony porządnie, a kable ładnie poprowadzone.\", \"emotions\": {\"joy\": 0.9998130202293396, \"trust\": 0.0011850812006741762, \"anticipation\": 0.0001676343526924029, \"surprise\": 9.354372741654515e-05, \"fear\": 9.581171616446227e-05, \"sadness\": 0.0001328510115854442, \"disgust\": 0.00015204882947728038, \"anger\": 0.00015209871344268322, \"positive\": 0.9998831748962402, \"negative\": 0.0007481498760171235, \"neutral\": 0.0008128843037411571}}]}"
+}

@@ -1,0 +1,9 @@
+{
+ "filename": "272646-negative-irony.txt",
+ "times": [
+  0.3139064260001305,
+  0.32888225800002147,
+  0.3461810290000358
+ ],
+ "raw": "{\"data\": [{\"text\": \"No cudownie, płatność niby zeszła z konta, a zamówienie dalej wisi jako nieopłacone – uwielbiam tę płynność zakupów.\", \"emotions\": {\"joy\": 0.9999696016311646, \"trust\": 0.0004225847951602191, \"anticipation\": 0.0008605073671787977, \"surprise\": 0.0009004435851238668, \"fear\": 0.001549196895211935, \"sadness\": 0.9317429065704346, \"disgust\": 0.0004322450258769095, \"anger\": 0.08487072587013245, \"positive\": 0.9533857107162476, \"negative\": 0.3011433780193329, \"neutral\": 0.009755455888807774}}]}"
+}

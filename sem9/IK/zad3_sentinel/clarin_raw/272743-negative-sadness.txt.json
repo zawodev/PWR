@@ -1,0 +1,9 @@
+{
+ "filename": "272743-negative-sadness.txt",
+ "times": [
+  0.33788853999999446,
+  0.325909122999974,
+  0.3280859799999689
+ ],
+ "raw": "{\"data\": [{\"text\": \"Jutro, i jutro, i jutro,\\nPełznie w tym drobnym tempie z dnia na dzień,\\nAż do ostatniej sylaby zapisanego czasu;\\nA wszystkie nasze wczoraj rozświetlały głupcom\\nDrogę ku prochowi śmierci\", \"emotions\": {\"joy\": 0.9257042407989502, \"trust\": 0.0002928527828771621, \"anticipation\": 0.9922996163368225, \"surprise\": 4.197261660010554e-05, \"fear\": 0.00030878049437887967, \"sadness\": 0.9781618118286133, \"disgust\": 0.2851485311985016, \"anger\": 0.03662818670272827, \"positive\": 0.5129345655441284, \"negative\": 0.5854418873786926, \"neutral\": 0.9142850041389465}}]}"
+}

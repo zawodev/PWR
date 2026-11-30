@@ -1,0 +1,9 @@
+{
+ "filename": "272674-neutral-none.txt",
+ "times": [
+  0.3286644659999638,
+  0.31967918400005146,
+  0.3183943090000412
+ ],
+ "raw": "{\"data\": [{\"text\": \"Ten przepis niby nie wygląda źle, ale bez zdjęcia gotowego dania trudno powiedzieć, co z tego wyjdzie.\", \"emotions\": {\"joy\": 0.6773543953895569, \"trust\": 0.00947157945483923, \"anticipation\": 0.9997872710227966, \"surprise\": 0.12264910340309143, \"fear\": 0.001934786676429212, \"sadness\": 0.9991939663887024, \"disgust\": 0.0012884278548881412, \"anger\": 9.130851685767993e-05, \"positive\": 0.9743038415908813, \"negative\": 0.9971592426300049, \"neutral\": 0.0014680407475680113}}]}"
+}

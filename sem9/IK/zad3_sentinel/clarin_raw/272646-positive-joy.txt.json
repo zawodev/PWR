@@ -1,0 +1,9 @@
+{
+ "filename": "272646-positive-joy.txt",
+ "times": [
+  0.32209931899978983,
+  0.34718389499994373,
+  0.32911010399993756
+ ],
+ "raw": "{\"data\": [{\"text\": \"O stary, ten polecony przez ciebie tytuł to strzał w dziesiątkę! Nie sądziłem, że tak szybko wciągnie mnie historia o życiu w PRL, już wrzucam do koszyka 🔥\", \"emotions\": {\"joy\": 0.9999665021896362, \"trust\": 0.06215273216366768, \"anticipation\": 0.9995074272155762, \"surprise\": 0.003767120884731412, \"fear\": 0.0004129903973080218, \"sadness\": 0.03997686877846718, \"disgust\": 0.0039164102636277676, \"anger\": 0.0011422623647376895, \"positive\": 0.9999752044677734, \"negative\": 0.012844591401517391, \"neutral\": 7.832853589206934e-05}}]}"
+}

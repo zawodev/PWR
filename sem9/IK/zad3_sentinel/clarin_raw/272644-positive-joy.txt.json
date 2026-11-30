@@ -1,0 +1,9 @@
+{
+ "filename": "272644-positive-joy.txt",
+ "times": [
+  0.3322241479997956,
+  0.3341512030001468,
+  0.2900034480001068
+ ],
+ "raw": "{\"data\": [{\"text\": \"Karta graficzna doszła w dwa dni, wszystko działa i Wiedźmin w końcu chodzi płynnie! Dzięki wielkie 😄\", \"emotions\": {\"joy\": 0.9999957084655762, \"trust\": 0.9924334287643433, \"anticipation\": 0.0006115701980888844, \"surprise\": 0.0003824437444563955, \"fear\": 0.00021772889886051416, \"sadness\": 0.000962323509156704, \"disgust\": 0.00027416853117756546, \"anger\": 0.000492527789901942, \"positive\": 0.9999852180480957, \"negative\": 0.0002714525908231735, \"neutral\": 0.00013042434875387698}}]}"
+}

@@ -1,0 +1,9 @@
+{
+ "filename": "272743-positive-joy.txt",
+ "times": [
+  0.343185086999938,
+  0.3475494990000243,
+  0.37139664000005723
+ ],
+ "raw": "{\"data\": [{\"text\": \"Nareszcie piątek, piąteczek, piątunio. Mogę zostawić szarą rzeczywistość tygodnia, odpalić GTA VI i grać cały dzień\", \"emotions\": {\"joy\": 0.9996033310890198, \"trust\": 0.0002556812542025, \"anticipation\": 0.001349882921203971, \"surprise\": 3.612959335441701e-05, \"fear\": 4.9891448725247756e-05, \"sadness\": 0.0006268118740990758, \"disgust\": 0.0008023600094020367, \"anger\": 0.0005944643635302782, \"positive\": 0.9999619722366333, \"negative\": 0.011797428131103516, \"neutral\": 0.0015958810690790415}}]}"
+}

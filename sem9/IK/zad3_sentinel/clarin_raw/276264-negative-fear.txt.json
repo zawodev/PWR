@@ -1,0 +1,9 @@
+{
+ "filename": "276264-negative-fear.txt",
+ "times": [
+  0.32382208699982584,
+  0.3326185479998003,
+  0.8765001799999936
+ ],
+ "raw": "{\"data\": [{\"text\": \"Mam jutro prezentację i niby wszystko przećwiczyłem, ale wciąż myślę, że zatnę się przy pierwszym pytaniu.\", \"emotions\": {\"joy\": 0.023417174816131592, \"trust\": 0.0344778411090374, \"anticipation\": 0.9998452663421631, \"surprise\": 0.014828444458544254, \"fear\": 0.4474754333496094, \"sadness\": 0.997137188911438, \"disgust\": 0.0005900433170609176, \"anger\": 0.00012081254681106657, \"positive\": 0.9467726349830627, \"negative\": 0.9997314810752869, \"neutral\": 0.003991582430899143}}]}"
+}

@@ -1,0 +1,9 @@
+{
+ "filename": "266539-negative-sadness.txt",
+ "times": [
+  0.2922044559998085,
+  0.30018622300008246,
+  0.37760262999995575
+ ],
+ "raw": "{\"data\": [{\"text\": \"Niestety nie udało mi się zwrócić biletu w aplikacji i przepadło mi osiemdziesiąt złotych.\", \"emotions\": {\"joy\": 0.0011244381312280893, \"trust\": 0.0003634712193161249, \"anticipation\": 0.0005106848548166454, \"surprise\": 0.13257576525211334, \"fear\": 0.0007425170624628663, \"sadness\": 0.9998996257781982, \"disgust\": 0.00010756740812212229, \"anger\": 0.038689274340867996, \"positive\": 0.0002651276590768248, \"negative\": 0.9992576241493225, \"neutral\": 9.879446588456631e-05}}]}"
+}

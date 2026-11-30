@@ -1,0 +1,9 @@
+{
+ "filename": "272674-negative-sadness.txt",
+ "times": [
+  0.3286386339998444,
+  0.42594226099981825,
+  0.3342753859999448
+ ],
+ "raw": "{\"data\": [{\"text\": \"Szkoda gadać, przypaliłem cały karmel w ostatniej minucie i cały deser poszedł do kosza, a tak się na niego nastawiłem :(\", \"emotions\": {\"joy\": 0.00042771094013005495, \"trust\": 0.000545838731341064, \"anticipation\": 0.0007923715165816247, \"surprise\": 0.9781098961830139, \"fear\": 0.0005057638045400381, \"sadness\": 0.9999885559082031, \"disgust\": 0.20678620040416718, \"anger\": 0.9920044541358948, \"positive\": 8.53121600812301e-05, \"negative\": 0.9999468326568604, \"neutral\": 4.730622822535224e-05}}]}"
+}

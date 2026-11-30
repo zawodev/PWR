@@ -1,0 +1,9 @@
+{
+ "filename": "266877-negative-fear.txt",
+ "times": [
+  0.3455773630000749,
+  0.3044537879998188,
+  0.3715297369999462
+ ],
+ "raw": "{\"data\": [{\"text\": \"Boję się, że nie zdążę na przesiadkę w Łodzi, a to ostatni pociąg do domu dzisiaj i nie mam gdzie przenocować.\", \"emotions\": {\"joy\": 0.0005012438050471246, \"trust\": 0.0008949882467277348, \"anticipation\": 0.9927570223808289, \"surprise\": 0.002432815730571747, \"fear\": 0.9992375373840332, \"sadness\": 0.9994494318962097, \"disgust\": 0.0145098976790905, \"anger\": 0.006017985288053751, \"positive\": 0.0011897677322849631, \"negative\": 0.9995158910751343, \"neutral\": 0.0019964990206062794}}]}"
+}

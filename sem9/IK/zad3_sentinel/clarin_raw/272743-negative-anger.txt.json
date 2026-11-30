@@ -1,0 +1,9 @@
+{
+ "filename": "272743-negative-anger.txt",
+ "times": [
+  0.3412530400000833,
+  0.3079988350000349,
+  0.35529692199997953
+ ],
+ "raw": "{\"data\": [{\"text\": \"Z samego serca piekieł dźgam cię! Z nienawiści pluję na ciebie ostatnim tchem!\", \"emotions\": {\"joy\": 0.001063855946995318, \"trust\": 0.0033524460159242153, \"anticipation\": 0.005647528916597366, \"surprise\": 0.0008729014080017805, \"fear\": 0.038321562111377716, \"sadness\": 0.9879476428031921, \"disgust\": 0.9999819993972778, \"anger\": 0.9999788999557495, \"positive\": 0.002534244442358613, \"negative\": 0.9997052550315857, \"neutral\": 0.0011505607981234789}}]}"
+}

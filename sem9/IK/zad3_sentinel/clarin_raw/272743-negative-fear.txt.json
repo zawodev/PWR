@@ -1,0 +1,9 @@
+{
+ "filename": "272743-negative-fear.txt",
+ "times": [
+  0.2913310209999054,
+  0.3214252669999951,
+  0.31564545099990937
+ ],
+ "raw": "{\"data\": [{\"text\": \"Ciągle sprawdzam drzwi, chociaż wiem, że nikt nie przyjdzie. Zanim wyszli, powiedziałem im, że wszystko w porządku. Żałuję, że to powiedziałem. Nie wiem, czy zniosę kolejną noc czekania i nasłuchiwania, czy nie rozlegnie się jakiś dźwięk, który może nigdy nie nadejść.\", \"emotions\": {\"joy\": 3.4469503589207307e-05, \"trust\": 0.00031537588802166283, \"anticipation\": 0.9156152606010437, \"surprise\": 0.0003483426116872579, \"fear\": 0.052112311124801636, \"sadness\": 0.9999794960021973, \"disgust\": 0.6158656477928162, \"anger\": 0.9103505611419678, \"positive\": 0.00012838700786232948, \"negative\": 0.9999759197235107, \"neutral\": 0.00010145457781618461}}]}"
+}

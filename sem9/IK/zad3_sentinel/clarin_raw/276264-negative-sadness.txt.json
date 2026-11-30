@@ -1,0 +1,9 @@
+{
+ "filename": "276264-negative-sadness.txt",
+ "times": [
+  0.3535406139999395,
+  0.33348151299992423,
+  0.3319055700001172
+ ],
+ "raw": "{\"data\": [{\"text\": \"Niby dzień jak każdy, ale wróciłem do pustego mieszkania i jakoś nagle zrobiło się bardzo cicho.\", \"emotions\": {\"joy\": 0.011821551248431206, \"trust\": 0.002923599909991026, \"anticipation\": 0.001286213519051671, \"surprise\": 0.9999943971633911, \"fear\": 0.003994335886090994, \"sadness\": 0.9982588887214661, \"disgust\": 0.04682071506977081, \"anger\": 0.0011987419566139579, \"positive\": 0.0038819657638669014, \"negative\": 0.9953746199607849, \"neutral\": 0.003726540133357048}}]}"
+}
